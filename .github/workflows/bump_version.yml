@@ -9,6 +9,11 @@ on:
       - 'example-app/**'
       - '.github/**'
 
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
 jobs:
   # Run all tests first before creating any tags
   test:
