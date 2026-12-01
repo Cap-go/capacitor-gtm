@@ -8,7 +8,7 @@ def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
 android {
-    namespace = "app.capgo.gtm"
+    namespace = "app.capgo.gtm.example"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
         applicationId = "app.capgo.gtm"
