@@ -10,7 +10,7 @@ import java.util.Map;
 @CapacitorPlugin(name = "GoogleTagManager")
 public class GoogleTagManagerPlugin extends Plugin {
 
-    private final String pluginVersion = "8.0.48";
+    private final String pluginVersion = "9.0.0";
 
     private GoogleTagManager implementation;
 
