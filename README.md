@@ -2,7 +2,7 @@
 
 # Capacitor Google Tag Manager Plugin (GTM)
 
-Use Google Tag Manager in your Capacitor app with the official GTM SDKs on iOS and Android. Push events and user properties to your container without app updates for every tag change. Install `@capgo/capacitor-gtm` on iOS, Android, and Web: the web adapter loads `gtm.js` into `window.dataLayer` and ignores `timeout`. Works in Ionic and plain Capacitor apps.
+Use Google Tag Manager in your Capacitor app with the official GTM SDKs on iOS and Android. Push events and user properties to your container without app updates for every tag change. Install `@capgo/capacitor-gtm` on iOS, Android, and Web: the web adapter loads `gtm.js` and queues calls in `window.dataLayer`; it ignores `timeout`. Works in Ionic and plain Capacitor apps.
 
 <a href="https://capgo.app/?ref=plugin_gtm"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-gtm" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
