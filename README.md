@@ -1,6 +1,8 @@
-# Capacitor Google Tag Manager Plugin
+<a id="capacitor-google-tag-manager-plugin"></a>
 
-Use Google Tag Manager in your Capacitor app with the official GTM SDKs on iOS and Android. Push events and user properties to your container without app updates for every tag change.
+# Capacitor Google Tag Manager Plugin (GTM)
+
+Use Google Tag Manager in your Capacitor app with the official GTM SDKs on iOS and Android. Push events and user properties to your container without app updates for every tag change. Install `@capgo/capacitor-gtm` on iOS, Android, and Web: the web adapter loads `gtm.js` and queues calls in `window.dataLayer`; it ignores `timeout`. Works in Ionic and plain Capacitor apps.
 
 <a href="https://capgo.app/?ref=plugin_gtm"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-gtm" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -45,7 +47,7 @@ A Capacitor plugin for integrating Google Tag Manager into your mobile applicati
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/gtm/
+Read the [Capacitor Google Tag Manager plugin guide](https://capgo.app/docs/plugins/gtm/) for setup, platform notes, and examples.
 
 ## Compatibility
 
@@ -59,20 +61,11 @@ The most complete doc is available here: https://capgo.app/docs/plugins/gtm/
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
+On Capacitor 8? See [Migrating from v8 to v9](#migrating-from-v8-to-v9) before installing.
 
-v9 of `@capgo/capacitor-gtm` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+<a id="installation"></a>
 
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-gtm@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Installation
+## Install the Capacitor Google Tag Manager plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -110,6 +103,21 @@ npx cap sync
    - Rename the file if needed so it uses only lowercase letters, digits, and underscores
    - The plugin resolves the resource name from your container ID, for example `GTM-ABCD12` becomes `res/raw/gtm_abcd12`
    - If you use JSON instead of the downloaded binary, it must be a simple default-container JSON. Full GTM export JSON files are not supported by the Android SDK
+
+<a id="migrating-from-v8-to-v9"></a>
+
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-gtm` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-gtm@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
 
 ## API
 
