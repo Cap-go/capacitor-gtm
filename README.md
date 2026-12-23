@@ -61,6 +61,8 @@ Read the [Capacitor Google Tag Manager plugin guide](https://capgo.app/docs/plug
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
+On Capacitor 8? See [Migrating from v8 to v9](#migrating-from-v8-to-v9) before installing.
+
 <a id="installation"></a>
 
 ## Install the Capacitor Google Tag Manager plugin
@@ -101,6 +103,8 @@ npx cap sync
    - Rename the file if needed so it uses only lowercase letters, digits, and underscores
    - The plugin resolves the resource name from your container ID, for example `GTM-ABCD12` becomes `res/raw/gtm_abcd12`
    - If you use JSON instead of the downloaded binary, it must be a simple default-container JSON. Full GTM export JSON files are not supported by the Android SDK
+
+<a id="migrating-from-v8-to-v9"></a>
 
 ## Migrating from v8 to v9
 
